@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setting</title>
+    <!-- start css -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/normalise.css">
+    <link rel="stylesheet" href="css/fremwork.css">
+    <link rel="stylesheet" href="css/mister.css">
+    <!-- start font family open sans-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:
+    wght@200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&
+    family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+</head>
+<body>
+    <div class="bage d-flex">
+        <!--  sidebar f bage --> 
+        <div class="sidebar bg-white p-20">
+            <h3 class="p-20">Elzero</h3>
+            <ul class="mt-20 ">
+                <li class="red-5"><a href="index.html" ><i class="fa-solid fa-chart-bar"></i>Dashboard</a></li>
+                <li class="bg-eee red-5"><a href="Setting.html" ><i class="fa-solid fa-gear"></i> Setting</a></li>
+                <li class="red-5"><a href="Profile.html"><i class="fa-solid fa-user"></i>Profile</a></li>
+                <li class="red-5"><a href="Projects.html"><i class="fa-solid fa-share-nodes"></i>Projects</a></li>
+                <li class="red-5"><a href="Courses.html"><i class="fa-solid fa-graduation-cap"></i>Courses</a></li>
+                <li class="red-5"><a href="Friends.html"><i class="fa-solid fa-people-group"></i>Friends</a></li>
+                <li class="red-5"><a href="Files.html"><i class="fa-solid fa-file"></i>Files</a></li>
+                <li class="red-5"><a href="Plans.html"><i class="fa-regular fa-map"></i>Plans</a></li>
+            </ul>
+        </div>
+
+        <!-- this is contant for bage --> 
+        <div class="contant-area p-20">
+
+            <!-- Start head -->
+        <div class="head flex-betwean bg-white p-10">
+            <form action="">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Type A Keyword" class="red-10 p-10 bg-eee">
+            </form>
+            <div class="prof d-flex">
+                <i class="fa-solid fa-bell height-c"></i>
+                <img src="pic/head.webp" alt="">
+            </div>
+        </div>
+            <!-- en> head -->
+        <!-- Start contant -->
+            <div class="main-text">
+                    <h1>Setting</h1>
+            </div>
+
+            <!-- start setting-bage -->
+        <div class="setting-bage d-grid gap-20 ">
+            <div class="site-control p-20 bg-white">
+                <label>
+                    <input type="checkbox" class="toggle-ckeckbox" checked>
+                    <div class="toggle-switch"></div>             
+                </label>
+                <div class="text-1 mb-20">
+                    <h2 class="mb-15">Site Control</h2>
+                    <p class="f-15 c-gray">Control The Website If There Is Maintenance</p>
+                </div>
+                <div class="text-2 mb-20">
+                    <h4 class="mb-20">Website Control</h4>
+                    <p class="f-15 c-gray">Open/Close Website And Type The Reason</p>
+                </div>
+                <textarea name="message" placeholder="close Message Content" class="p-10"></textarea>
+            </div>
+
+            <div class="general-info p-20 bg-white">
+                <h2>General Info</h2>
+                <p class="c-gray f-15 mt-15 mb-20">General Information About Your Account</p>
+                <p class="c-gray f-15 mb-10">First name</p>
+                <input type="text" name="name" placeholder="First Name" class="p-10 mb-15">
+                <p class="c-gray f-15 mb-10">Last name</p>
+                <input type="text" name="name" placeholder="Last Name" class="p-10 mb-15">
+                <p class="c-gray f-15 mb-10">Last name</p>
+                <input type="email" name="email" placeholder="o@nn.sa" readonly class="p-10 mb-15 email">
+                <button>Change</button>
+            </div>
+
+            <div class="security-info bg-white p-20">
+                <h2>Security Info</h2>
+                <p class="mt-15 mb-20 c-gray f-15">Security Information About Your Account</p>
+
+                <div class="password flex-betwean">
+                    <div class="text">
+                        <h4>Passowrd</h4>
+                        <p class="mt-10 pb-20 c-gray f-15 border-b">Last Change On 25/10/2021</p>
+                    </div>
+                    <a href="#">Change</a>
+                </div>
+
+                <div class="factor flex-betwean mt-15">
+                    <div class="text">
+                        <h4>Two-Factor Authentication</h4>
+                        <p class="mt-10 pb-20 c-gray f-15 border-b">Enable/Disable The Feature</p>
+                    </div>
+                    <label >
+                        <input type="checkbox" class="toggle-ckeckbox" checked>
+                        <div class="toggle-switch"></div>
+                    </label>
+                </div>
+
+                <div class="Devices flex-betwean mt-15">
+                    <div class="text">
+                        <h4>Devices</h4>
+                        <p class="mt-10 pb-20 c-gray f-15 ">Check The Login Devices List</p>
+                    </div>
+                    <a href="#">Devices</a>
+                </div>
+            </div>
+
+            <div class="Social-Info p-20 bg-white">
+                <h2>Social Info</h2>
+                <p class="c-gray f-15 mt-15 mb-20">Social Media Information</p>
+
+                <div class="social">
+                    <div class="bg-eee p-10 mb-10">
+                        <i class="fa-brands fa-twitter"></i>
+                        <input type="text" placeholder="Twitter Username">
+                    </div>
+                    <div class="bg-eee p-10 mb-10">
+                        <i class="fa-brands fa-youtube"></i>
+                        <input type="text" placeholder="Youtoube Username">
+                    </div>
+                    <div class="bg-eee p-10 mb-10">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <input type="text" placeholder="Facebook Username">
+                    </div>
+                    <div class="bg-eee p-10 mb-10">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                        <input type="text" placeholder="linkedin Username">
+                    </div>
+                </div>
+            </div>
+
+            <div class="Widgets-Control p-20 bg-white">
+                <h2>Widgets Control</h2>
+                <p class="mb-20 mt-15 c-gray f-15">Show/Hide Widgets</p>
+                <div class="checkboox">
+                    <label class="mb-15">
+                        <input type="checkbox" checked>
+                        <div>
+                            <span class="shape-box red-5" ></span>
+                            Quick Draft
+                        </div>
+                    </label>
+                    <label class="mb-15">
+                        <input type="checkbox" checked>
+                        <div>
+                            <span class="shape-box red-5" ></span>
+                            Yearly Targets
+                        </div>
+                    </label>
+                    <label class="mb-15">
+                        <input type="checkbox" >
+                        <div>
+                            <span class="shape-box red-5" ></span>
+                            Tickets Statistics
+                        </div>
+                    </label>
+                    <label class="mb-15">
+                        <input type="checkbox" checked>
+                        <div>
+                            <span class="shape-box red-5" ></span>
+                            Latest News
+                        </div>
+                    </label>
+                    <label class="mb-15">
+                        <input type="checkbox" checked>
+                        <div>
+                            <span class="shape-box red-5" ></span>
+                            Latest Tasks
+                        </div>
+                    </label>
+                    <label class="mb-15">
+                        <input type="checkbox" checked>
+                        <div>
+                            <span class="shape-box red-5" ></span>
+                            Top Search Items
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+            <div class="Backup-Manager bg-white p-20">
+                <h2>Backup Manager</h2>
+                <p class="f-15 c-gray mb-20 mt-15">Control Backup Time And Location</p>
+
+                <div class="radio">
+                    <div class="mb-15">
+                        <input type="radio" id="Daily" name="rad">
+                        <label class="d-flex " for="Daily">
+                            Daily
+                        </label>
+                    </div>
+                    <div class="mb-15">
+                        <input type="radio" id="Weekly" name="rad">
+                        <label class="d-flex" for="Weekly">
+                            Weekly
+                        </label>
+                    </div>
+                    <div class="mb-15">
+                        <input type="radio" id="Monthly" name="rad">
+                        <label class="d-flex" for="Monthly">
+                            Monthly
+                        </label>
+                    </div>
+                </div>
+
+                <div class="services d-flex mt-20 flex-mobil">
+                    <label>
+                        <input type="checkbox" >
+                        <div class="serv text-c p-20">
+                            <i class="fa-solid fa-server mb-15 "></i>
+                            <h4>Meganman</h4>
+                        </div>
+                    </label>
+                    
+                    <label>
+                        <input type="checkbox" >
+                        <div class="serv text-c p-20">
+                            <i class="fa-solid fa-server mb-15 "></i>
+                            <h4>Zero</h4>
+                        </div>
+                    </label>
+                    
+                    <label>
+                        <input type="checkbox" >
+                        <div class="serv text-c p-20">
+                            <i class="fa-solid fa-server mb-15 "></i>
+                            <h4>Zero</h4>
+                        </div>
+                    </label>
+                    
+                </div>
+            </div>
+        </div>
+
+            <!-- start setting-bage -->
+        </div>
+    </div>
+</body>
+</html>

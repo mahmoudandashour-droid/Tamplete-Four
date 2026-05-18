@@ -1,0 +1,182 @@
+/*Start Box */
+.d-flex{
+    display: flex;
+}
+.d-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(450px,1fr));
+}
+.text-c{
+    text-align: center;
+}
+.height-c{
+    top: 50%;
+    transform: translateY(-50%);
+}
+.width-c{
+    left: 50%;
+    transform: translateX(-50%);
+}
+.position-c{
+    left: 50%;
+    top: 50%;
+    transform: translate(-50% , -50%);
+}
+
+/*End Box */
+/* Start Padding And Margin */
+.p-5{
+    padding: 5px;
+}
+.p-10{
+    padding: 10px;
+}
+.p-20{
+    padding: 20px;
+}
+.pt-10{
+    padding-top: 10px;
+}
+.pt-15{
+    padding-top: 15px;
+}
+.p-tb-10{
+    padding: 10px 0px;
+}
+.p-tb-20{
+    padding: 20px 0px;
+}
+.pb-10{
+    padding-bottom: 10px ;
+}
+.pb-15{
+    padding-bottom: 15px ;
+}
+.pb-20{
+    padding-bottom: 20px ;
+}
+.pl-20{
+    padding-left: 20px;
+}
+.pl-25{
+    padding-left: 25px;
+}
+.m-20{
+    margin: 20px;
+}
+.mt-5{
+    margin-top: 5px;
+}
+.mt-10{
+    margin-top: 10px;
+}
+.mt-15{
+    margin-top: 15px;
+}
+.mt-20{
+    margin-top: 20px;
+}
+.mr-5{
+    margin-right: 5px;
+}
+.m-tb10{
+    margin: 10px 0px;
+}
+.mb-10{
+    margin-bottom: 10px;
+}
+.mb-15{
+    margin-bottom: 15px;
+}
+.mb-20{
+    margin-bottom: 20px;
+}
+/* End Padding And Margin */
+/*Start color */
+.bg-white{
+    background-color: white;
+}
+.bg-eee{
+    background-color: #eee;
+}
+
+.c-black{
+    color: black;
+}
+.c-gray{
+    color: gray;
+}
+
+.f-15{
+    font-size: 15px;
+}
+.f-bold{
+    font-weight: bold;
+}
+/*End color */
+/* Start border */
+.red-6px{
+    border-radius: 6px;
+}
+.red-10{
+    border-radius: 10px;
+}
+
+/* End border */
+/* Start componand */ 
+.flex-betwean{
+    display: flex;
+    align-items: center;    
+    justify-content: space-between;
+}
+.flex-around{
+    display: flex;
+    align-items: center;    
+    justify-content: space-around;
+}
+.flex-center{
+    display: flex;
+    align-items: center;    
+    justify-content: center;
+}
+.align-center{
+    align-items: center;
+}
+.gap-20{
+    gap: 20px;
+}
+.but-shape{
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+.d-block{
+    display: block;
+}
+
+.border-b{
+    border-bottom: 1px solid #eee;
+}
+/* end componand */
+
+/* Start size */
+.w-full{
+    width: 100%;
+}
+/* End size */
+
+/* media */
+@media (max-width:767px){
+.block-mobil{
+    display: block;
+}
+.flex-mobil{
+    flex-direction: column;
+}
+.hidden-mobil{
+    display: none;
+}
+.d-grid{
+    grid-template-columns: minmax(200px, 1fr);
+}
+}
+/* media */
